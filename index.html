@@ -365,7 +365,7 @@ start();
 "use strict";
 /* Toegangsscherm. Plak hieronder tussen de aanhalingstekens de code die u krijgt via ...adres-van-de-site/#instellen.
    Let op: dit is een drempel, geen echte beveiliging. De broncode blijft leesbaar. */
-const CODE='';
+const CODE='c1db29f2bb4c24552bad53c3c6abdd9c14262d537b5a9a5bccb9cde73b0f974a';
 (()=>{const f=document.getElementById('slot'),ww=document.getElementById('slot-ww'),uit=document.getElementById('slot-uit'),instel=location.hash==='#instellen';
  const hash=async t=>[...new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(t)))].map(b=>b.toString(16).padStart(2,'0')).join('');
  const openen=()=>document.body.classList.remove('locked');
